@@ -1,0 +1,41 @@
+# ── Virtual Environment ────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── Python Cache ───────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# ── InsightFace Models (downloaded automatically on first run) ─────────
+# Remove this line if you want to commit models for offline portability
+~/.insightface/
+
+# ── Storage (personal data — do NOT commit) ───────────────────────────
+storage/faces/
+storage/embeddings/
+storage/excel_data/
+
+# ── Logs ───────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ── IDE & Editor ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# ── Build / Packaging ─────────────────────────────────────────────────
+dist/
+build/
+*.spec
+*.egg-info/
+
+# ── Environment Variables ──────────────────────────────────────────────
+.env
+.env.local

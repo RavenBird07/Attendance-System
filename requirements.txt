@@ -1,0 +1,7 @@
+customtkinter
+opencv-python
+insightface
+onnxruntime
+numpy
+openpyxl
+Pillow
